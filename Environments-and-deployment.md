@@ -18,3 +18,9 @@ Here's a summary of the current infrastructure and the environments.
 ### Development (localhost)
 - S3 bucket name: `opencollective-development`
 
+## S3 Permissions
+
+- Production: WIP
+- Staging: 
+  - `GetObject`: Only the referer `http://opencollective-staging-app.herokuapp.com/`
+  - `GetObject/PutObject`: Only the referer `http://opencollective-staging-api.herokuapp.com/`

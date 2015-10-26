@@ -24,3 +24,4 @@ Here's a summary of the current infrastructure and the environments.
 - Staging: 
   - `GetObject`: Only the referer `http://opencollective-staging-app.herokuapp.com/`
   - `GetObject/PutObject`: Only the referer `http://opencollective-staging-api.herokuapp.com/`
+- Testing/Development: Everyone can do all (information is not sensitive), To discuss

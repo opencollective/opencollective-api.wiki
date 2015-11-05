@@ -34,3 +34,7 @@ git remote add heroku-staging https://git.heroku.com/opencollective-staging-api.
 # APP
 git remote add heroku-staging https://git.heroku.com/opencollective-staging-app.git
 ```
+
+## Secrets
+
+The JWT secrets have been generated with https://www.grc.com/passwords.htm

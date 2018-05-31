@@ -5,7 +5,7 @@ If you're setting up a local demo instance of OpenCollective.com, you may find t
 A host organization is just a regular organization with a Stripe account attached. Here are some test credentials taken from [`/test/dbdumps/opencollective_dvl.pgsql`](https://github.com/opencollective/opencollective-api/blob/master/test/dbdumps/opencollective_dvl.pgsql)
 
 #### Test keys for Stripe
-| Test account | Publishable key | Secret key |
+| Account | Publishable key | Secret key |
 |---|---|---|
-| Account #1 | `pk_test_l7H1cDlh2AekeETfq742VJbC` | `sk_test_iDWQubtz4ixk0FQg1csgCi6p` |
-| Account #2 | `pk_test_OSQ8IaRSyLe9FVHMivgRjQng` | `sk_test_Hcsz2JJdMzEsU28c6I8TyYYK` |
+| #1 | `pk_test_l7H1cDlh2AekeETfq742VJbC` | `sk_test_iDWQubtz4ixk0FQg1csgCi6p` |
+| #2 | `pk_test_OSQ8IaRSyLe9FVHMivgRjQng` | `sk_test_Hcsz2JJdMzEsU28c6I8TyYYK` |

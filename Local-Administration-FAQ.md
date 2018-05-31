@@ -13,3 +13,7 @@ A host organization is just a regular organization with a Stripe account attache
 ### Q: How do I enable applications on a host organization?
 
 Add in the settings column of the organization collective this: `{ "apply": true }`
+
+### Q: What's an example of a preconfigured host org/collective in the sample DB dump?
+
+Lookup `brusselstogetherasbl` slug in the `Collectives` table to see its settings and the `ConnectedAccounts` linked to it.

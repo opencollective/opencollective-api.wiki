@@ -9,3 +9,7 @@ A host organization is just a regular organization with a Stripe account attache
 |:-:|:-:|:-:|
 | #1 | `pk_test_l7H1cDlh2AekeETfq742VJbC` | `sk_test_iDWQubtz4ixk0FQg1csgCi6p` |
 | #2 | `pk_test_OSQ8IaRSyLe9FVHMivgRjQng` | `sk_test_Hcsz2JJdMzEsU28c6I8TyYYK` |
+
+### Q: How do I enable applications on a host organization?
+
+Add in the settings column of the organization collective this: `{ "apply": true }`
